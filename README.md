@@ -1,0 +1,2 @@
+# terpscore
+Terms rooms manager
